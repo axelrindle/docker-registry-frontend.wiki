@@ -1,7 +1,7 @@
-## Navigation
+# Navigation
 
-#### [Home]()
+### [Home]()
 
-#### [Deployment](deployment)
+### [Deployment](deployment)
   - [Configuration](configuration)
   - [Upgrading](upgrading)
